@@ -1,0 +1,8 @@
+{
+  "name": "AIwithYogesh",
+  "description": "All-round LabWare LIMS knowledge base, interactive FAQ, architecture explorer, and AI Agent by AIwithYogesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
